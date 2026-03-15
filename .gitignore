@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build folders
+frontend/build
+backend/dist
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.swp
+
+# Coverage
+coverage/
